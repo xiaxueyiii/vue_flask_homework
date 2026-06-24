@@ -1,0 +1,47 @@
+# dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# build outputs
+dist/
+build/
+frontend/dist/
+backend/dist/
+backend/build/
+
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# logs
+*.log
+logs/
+frontend/codex_output/
+frontend/temp/
+
+# local env
+.env
+backend/.env
+frontend/.env
+.env.local
+*.local
+
+# IDE/system files
+.idea/
+.vscode/
+.vs/
+.svn/
+.DS_Store
+Thumbs.db
+
+# generated packages and reports
+*.pdf
+*.docx
+*.pyproj
+*.sln
+*.user
